@@ -1,0 +1,55 @@
+{
+	"name": "n8n-nodes-marian-coach",
+	"version": "0.1.0",
+	"description": "n8n node for the free engineering-leadership API by Marian (marian.coach)",
+	"license": "MIT",
+	"homepage": "https://www.marian.coach/mcp",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"mcp",
+		"engineering-management",
+		"engineering-leadership",
+		"ai-agents"
+	],
+	"author": {
+		"name": "Marian Kamenistak",
+		"email": "marian@engineeringleaders.io"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/marian-kamenistak/n8n-nodes-marian-coach.git"
+	},
+	"bugs": {
+		"url": "https://github.com/marian-kamenistak/n8n-nodes-marian-coach/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "npm run build && node test/node.test.js",
+		"prepublishOnly": "npm run lint && npm run build"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [],
+		"nodes": [
+			"dist/nodes/MarianCoach/MarianCoach.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
